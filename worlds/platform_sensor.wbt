@@ -1,0 +1,40 @@
+#VRML_SIM R2023b utf8
+WorldInfo {
+  basicTimeStep 10
+}
+Viewpoint {
+  orientation 0 1 0 0.8
+  position 0 0.5 2.0
+}
+TexturedBackground {}
+TexturedBackgroundLight {}
+
+DEF PLATFORM Solid {
+  translation 0 0 0
+  rotation 0 1 0 0
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.2 0.5 0.8 roughness 0.6 metalness 0.0 }
+      geometry Box { size 0.6 0.1 0.6 }
+    }
+    DEF SENSOR Transform {
+      translation 0.0 0.0 0.0
+      children [
+        Shape {
+          appearance PBRAppearance { baseColor 1 0.2 0.2 }
+          geometry Sphere { radius 0.03 }
+        }
+      ]
+    }
+  ]
+  boundingObject Box { size 0.6 0.1 0.6 }
+  physics Physics {
+    centerOfMass 0 0 0
+    mass 100
+  }
+}
+
+DEF SUP Robot {
+  supervisor TRUE
+  controller "logger"
+}

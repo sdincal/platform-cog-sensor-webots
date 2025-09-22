@@ -1,0 +1,15 @@
+{
+  "centerOfMass": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "delta_sensor": [
+    3.048,
+    -6.096,
+    -45.72
+  ],
+  "csv_file": "input/attitude.csv",
+  "time_step_ms": 10,
+  "rz_pdf_sign": "pdf"
+}
