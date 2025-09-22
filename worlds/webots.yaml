@@ -1,0 +1,4 @@
+# webots.yaml (place at your repo root)
+# Minimal config to run on webots.cloud
+type: demo
+publish: true
